@@ -1,0 +1,159 @@
+/* Reset styles */
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+/* Body styles */
+body {
+  font-family: "League Spartan", serif;
+  background-color: var(--White);
+  min-height: 100vh;
+  display: grid;
+  place-content: center;
+}
+
+/* Root variables */
+:root {
+  --VeryDarkMagenta: hsl(300, 43%, 22%);
+  --SoftPink: hsl(333, 80%, 67%);
+  --DarkGrayishMagenta: hsl(303, 10%, 53%);
+  --LightGrayishMagenta: hsl(300, 24%, 96%);
+  --White: hsl(0, 0%, 100%);
+}
+/* General styles */
+img {
+  max-width: 100%;
+  display: block;
+}
+
+/* Section styles */
+.top-pattern-bg,
+.bottom-pattern-bg {
+  position: absolute;
+}
+
+.top-pattern-bg {
+  top: 0;
+  left: 0;
+}
+.bottom-pattern-bg {
+  bottom: 0;
+  right: 0;
+  width: 60%;
+}
+.container {
+  max-width: 1200px;
+  margin: 1rem;
+}
+.top-section {
+  margin-bottom: 4rem;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+}
+.top-section .left h1 {
+  color: var(--VeryDarkMagenta);
+  font-size: 3.5rem;
+  margin-bottom: 2rem;
+  line-height: 1;
+}
+.top-section .left p {
+  color: var(--VeryDarkMagenta);
+  font-size: 1.15rem;
+  line-height: 1.3;
+}
+.top-section .right .item {
+  color: var(--VeryDarkMagenta);
+  background-color: var(--LightGrayishMagenta);
+  padding: 1rem;
+  margin-bottom: 1rem;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  border-radius: 0.5rem;
+}
+.top-section .right .item:nth-child(1) {
+  margin-left: -5rem;
+}
+
+.top-section .right .item:nth-child(2) {
+  margin-left: -2.5rem;
+}
+.top-section .right .item .stars {
+  display: flex;
+  gap: 0.5rem;
+}
+.bottom-section .grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 1.5rem;
+}
+.card {
+  background-color: var(--VeryDarkMagenta);
+  color: var(--LightGrayishMagenta);
+  padding: 2rem;
+  line-height: 1.3;
+  align-self: center;
+  border-radius: 0.5rem;
+}
+.card .person {
+  margin-bottom: 1.5rem;
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+}
+.card .person img {
+  border-radius: 50%;
+  width: 50px;
+}
+.card .person .verified {
+  color: var(--SoftPink);
+}
+.card:nth-child(2) {
+  margin-top: 2rem;
+}
+.card:nth-child(3) {
+  margin-top: 4rem;
+}
+
+/* Responsive All Devices */
+@media (max-width: 1024px) {
+  .top-section {
+    gap: 6rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .container {
+    padding: 3rem 1rem;
+  }
+
+  .top-section {
+    text-align: center;
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+  .top-section .right .item:nth-child(1),
+  .top-section .right .item:nth-child(2) {
+    margin-left: initial;
+  }
+  .top-section .right .item {
+    flex-direction: column;
+  }
+  .bottom-section .grid {
+    grid-template-columns: 1fr;
+  }
+  .card:nth-child(2),
+  .card:nth-child(3) {
+    margin-top: initial;
+  }
+
+  @media (max-width: 540px) {
+    .top-section .left h1 {
+      font-size: 3rem;
+    }
+  }
+}
